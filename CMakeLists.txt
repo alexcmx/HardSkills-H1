@@ -13,7 +13,12 @@ add_executable(firmware src/main.c
 
 # Cusom folders
 target_sources(firmware PRIVATE src/generator/generator.c)
+target_sources(firmware PRIVATE src/consumer/consumer.c)
+target_sources(firmware PRIVATE src/statistic/statistic.c)
 target_include_directories(firmware PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/generator)
+target_include_directories(firmware PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/consumer)
+target_include_directories(firmware PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/common)
+target_include_directories(firmware PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/statistic)
 target_include_directories(firmware PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 
